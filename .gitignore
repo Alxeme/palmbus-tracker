@@ -1,0 +1,16 @@
+# Environnements virtuels
+venv/
+.env
+
+# Docker & Données
+.data/
+postgres_data/
+redis_data/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# VS Code
+.vscode/
+.devcontainer/
